@@ -1,0 +1,1048 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portafolio Laboral – Abril Denise Toloza</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--sage:#4A6B5B;--sage-lt:#6B8C7A;--cream:#F9F6F1;--sand:#EDE6DC;--ink:#1C1C1C;--muted:#6B6560;--accent:#B5704F;--star:#D4933A}
+body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--ink);line-height:1.6}
+
+/* HERO */
+.hero{background:var(--sage);color:#fff;padding:64px 24px 52px;text-align:center;position:relative;overflow:hidden}
+.hero-canvas{position:absolute;inset:0;pointer-events:none}
+.hero-eyebrow{font-size:11px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:rgba(255,255,255,.6);margin-bottom:12px;position:relative}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(32px,6vw,54px);font-weight:600;line-height:1.1;margin-bottom:8px;position:relative}
+.hero h1 span{font-weight:400;opacity:.75}
+.hero .role{font-size:15px;color:rgba(255,255,255,.75);font-weight:300;margin-bottom:28px;position:relative}
+.hero-links{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;position:relative}
+.hero-links a{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.28);color:#fff;padding:9px 20px;border-radius:5px;font-size:13px;font-weight:500;text-decoration:none;transition:background .25s,transform .2s}
+.hero-links a:hover{background:rgba(255,255,255,.24);transform:translateY(-1px)}
+
+/* MODALS */
+.modal-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,0);z-index:1000;align-items:center;justify-content:center;backdrop-filter:blur(0px);transition:background .35s,backdrop-filter .35s}
+.modal-overlay.open{display:flex;animation:fadeInBg .35s forwards}
+@keyframes fadeInBg{to{background:rgba(10,12,11,.55);backdrop-filter:blur(3px)}}
+.contact-modal-box{
+  position:relative;
+  overflow:hidden;
+  background:linear-gradient(165deg,#1c2420 0%,#202b25 35%,#2b3a32 65%,#3a4f43 100%);
+  border-radius:16px;
+  padding:36px 34px;
+  max-width:370px;
+  width:90%;
+  box-shadow:0 30px 80px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.06) inset;
+  transform:translateY(28px) scale(.96);
+  opacity:0;
+  animation:popIn .4s cubic-bezier(.2,.8,.2,1) .05s forwards;
+}
+@keyframes popIn{to{transform:translateY(0) scale(1);opacity:1}}
+.contact-modal-glow{
+  position:absolute;
+  top:-60px;right:-60px;
+  width:220px;height:220px;
+  background:radial-gradient(circle,rgba(181,112,79,.35) 0%,transparent 70%);
+  pointer-events:none;
+}
+.contact-modal-box h3{font-family:'Playfair Display',serif;font-size:24px;margin-bottom:4px;color:#fff;position:relative}
+.contact-sub{font-size:12.5px;color:rgba(255,255,255,.5);margin-bottom:22px;position:relative}
+.modal-x{
+  position:absolute;top:16px;right:16px;
+  background:rgba(255,255,255,.08);
+  border:none;color:rgba(255,255,255,.7);
+  width:28px;height:28px;border-radius:50%;
+  cursor:pointer;font-size:13px;
+  display:flex;align-items:center;justify-content:center;
+  transition:background .2s,color .2s;
+}
+.modal-x:hover{background:rgba(255,255,255,.18);color:#fff}
+.contact-item{display:flex;align-items:center;gap:14px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.1);position:relative}
+.contact-item:last-child{border-bottom:none;padding-bottom:0}
+.contact-icon{width:42px;height:42px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.15);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.contact-icon svg{fill:#D4EDE0;width:17px;height:17px}
+.contact-text .label{font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:1.5px;color:rgba(255,255,255,.45);margin-bottom:3px}
+.contact-text .val{font-size:14.5px;font-weight:500;color:#fff}
+.contact-text a{color:#fff;text-decoration:none}
+.contact-text a:hover{color:#D4EDE0;text-decoration:underline}
+
+/* INTRO */
+.intro{max-width:740px;margin:52px auto 32px;padding:0 24px;text-align:center}
+.intro p{font-size:16px;font-weight:300;color:var(--muted);line-height:1.78}
+.intro strong{color:var(--ink);font-weight:500}
+
+/* BADGES */
+.badge-row{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;margin:0 auto 20px;padding:0 24px;max-width:640px}
+.badge{background:#fff;border:1px solid var(--sand);border-radius:10px;padding:18px 28px;text-align:center;min-width:150px;transition:box-shadow .2s,transform .2s}
+.badge:hover{box-shadow:0 6px 20px rgba(0,0,0,.07);transform:translateY(-2px)}
+.badge .val{font-family:'Playfair Display',serif;font-size:32px;font-weight:600;color:var(--sage)}
+.badge .lbl{font-size:11px;color:var(--muted);margin-top:3px}
+
+/* FIRST NOTE */
+.first-note{max-width:740px;margin:0 auto 48px;padding:0 24px}
+.first-note-inner{background:#fff;border:1px solid var(--sand);border-left:4px solid var(--accent);border-radius:6px;padding:18px 22px;display:flex;gap:14px;align-items:flex-start}
+.first-note-inner p{font-size:13.5px;color:var(--muted);line-height:1.68}
+.first-note-inner strong{color:var(--ink)}
+
+/* QUOTE HERO */
+.quote-hero{background:var(--sage);color:#fff;padding:52px 24px;text-align:center;margin-bottom:56px;position:relative;overflow:hidden}
+.quote-hero blockquote{max-width:640px;margin:0 auto;font-family:'Playfair Display',serif;font-size:clamp(17px,3vw,24px);font-weight:400;line-height:1.58;font-style:italic;color:rgba(255,255,255,.93);position:relative}
+.quote-hero cite{display:block;margin-top:16px;font-style:normal;font-size:13px;color:rgba(255,255,255,.55);font-family:'DM Sans',sans-serif}
+
+/* BLUR NOTE */
+.blur-note{max-width:900px;margin:0 auto 24px;padding:0 24px}
+.blur-note-inner{background:#fff;border:1px solid var(--sand);border-radius:6px;padding:13px 18px;display:flex;align-items:flex-start;gap:10px}
+.blur-note-inner p{font-size:12px;color:var(--muted);line-height:1.62}
+
+/* REVIEWS */
+.reviews-section{max-width:960px;margin:0 auto 64px;padding:0 24px}
+.section-eyebrow{text-align:center;font-size:11px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+.section-title{text-align:center;font-family:'Playfair Display',serif;font-size:clamp(24px,4vw,34px);font-weight:600;margin-bottom:10px}
+.section-sub{text-align:center;font-size:14px;color:var(--muted);margin-bottom:36px;line-height:1.68;max-width:580px;margin-left:auto;margin-right:auto}
+.reviews-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}
+.card{background:#fff;border:1px solid var(--sand);border-radius:10px;padding:20px;display:flex;flex-direction:column;gap:11px;transition:box-shadow .25s,transform .25s;opacity:0;transform:translateY(16px)}
+.card.visible{opacity:1;transform:translateY(0);transition:opacity .45s ease,transform .45s ease,box-shadow .25s,border-color .25s}
+.card:hover{box-shadow:0 8px 30px rgba(0,0,0,.08);transform:translateY(-3px)}
+.card-header{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}
+.av{width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700;color:#fff;flex-shrink:0;letter-spacing:.5px}
+.rname{font-weight:600;font-size:13.5px;color:var(--ink)}
+.rmeta{font-size:11px;color:var(--muted);margin-top:1px}
+.stars{display:flex;gap:2px}
+.stars svg{width:13px;height:13px;fill:var(--star)}
+.stars svg.e{fill:#DDD}
+.card-body{font-size:13.5px;color:var(--muted);line-height:1.68;font-weight:300;flex:1}
+.a{color:var(--sage);font-weight:700}
+/* blur: default legible, hover = clear */
+.b{filter:blur(2px);color:#999;display:inline;cursor:default;transition:filter .3s,color .3s}
+.b:hover{filter:blur(0);color:var(--muted)}
+
+/* FOOTER */
+footer{background:var(--sage);color:rgba(255,255,255,.7);text-align:center;padding:36px 24px;font-size:13px}
+footer a{color:rgba(255,255,255,.9);text-decoration:none;font-weight:500}
+footer a:hover{text-decoration:underline}
+.fd{margin:14px 0;border:none;border-top:1px solid rgba(255,255,255,.15)}
+.footer-name{font-family:'Playfair Display',serif;font-size:18px;color:#fff;margin-bottom:12px}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <canvas class="hero-canvas" id="heroCanvas"></canvas>
+  <div class="hero-eyebrow">Portafolio Laboral</div>
+  <h1>Abril Denise <span>Toloza</span></h1>
+  <p class="role">Atención al Cliente · Logística · Comercio Minorista</p>
+  <div class="hero-links">
+    <a href="https://www.linkedin.com/in/abriltoloza" target="_blank">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2zm-9 14H7v-7h3v7zm-1.5-8.27a1.73 1.73 0 1 1 0-3.46 1.73 1.73 0 0 1 0 3.46zM17 17h-3v-3.66c0-.98-.37-1.65-1.23-1.65-.67 0-1.07.45-1.25.89-.06.16-.08.38-.08.6V17h-3s.04-9 0-10h3v1.42c.4-.62 1.11-1.5 2.7-1.5 1.97 0 3.44 1.29 3.44 4.06V17z"/></svg>
+      LinkedIn
+    </a>
+    <a href="#" onclick="openModal('contactModal');return false;">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,12 2,6"/></svg>
+      Contacto
+    </a>
+  </div>
+</header>
+
+<!-- CONTACT MODAL -->
+<div class="modal-overlay" id="contactModal" onclick="if(event.target===this)closeModal('contactModal')">
+  <div class="contact-modal-box">
+    <button class="modal-x" onclick="closeModal('contactModal')" aria-label="Cerrar">✕</button>
+    <div class="contact-modal-glow"></div>
+    <h3>Hablemos</h3>
+    <p class="contact-sub">Estos son mis datos de contacto</p>
+    <div class="contact-item">
+      <div class="contact-icon"><svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg></div>
+      <div class="contact-text"><div class="label">Correo electrónico</div><div class="val"><a href="mailto:toloza.abril.denise@gmail.com">toloza.abril.denise@gmail.com</a></div></div>
+    </div>
+    <div class="contact-item">
+      <div class="contact-icon"><svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57A1 1 0 0 1 21 16.5v3.5A1 1 0 0 1 20 21 17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5A1 1 0 0 1 8.5 4c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.02l-2.2 2.19z"/></svg></div>
+      <div class="contact-text"><div class="label">Teléfono · WhatsApp</div><div class="val"><a href="https://wa.me/541167802938" target="_blank">+54 11 6780-2938</a></div></div>
+    </div>
+  </div>
+</div>
+
+<section class="intro">
+  <p>Hay algo que no se puede fabricar: la experiencia genuina de sentirse bien atendido. <strong>Cada reseña que encontrás en esta página fue escrita de forma voluntaria</strong>, sin pedido ni incentivo, por personas que sintieron que su experiencia merecía ser contada. Para mí, eso es el mayor reflejo de mi forma de trabajar: vocación de servicio, presencia real y atención que se recuerda.</p>
+</section>
+
+<div class="badge-row">
+  <div class="badge"><div class="val">5★</div><div class="lbl">Calificación promedio</div></div>
+  <div class="badge"><div class="val">77</div><div class="lbl">Reseñas que me mencionan</div></div>
+  <div class="badge"><div class="val">~40%</div><div class="lbl">Personas con única reseña</div></div>
+</div>
+
+<div class="first-note">
+  <div class="first-note-inner">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#B5704F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;margin-top:2px"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+    <p>Algo que me llena de orgullo: una parte importante de quienes escribieron estas reseñas <strong>tenían una sola reseña en toda su historia en Google Maps</strong>. Nunca antes lo habían hecho. Que hayan elegido hacerlo después de que los atendí es algo que guardo con mucho cariño.</p>
+  </div>
+</div>
+
+<div class="quote-hero">
+  <blockquote>
+    "Con la atención de la señorita Abril te genera un ambiente muy lindo en el que te sentís súper bienvenido, sinceramente imposible no quedarse después de tan lindo servicio."
+    <cite>— SonryYT · Reseña en Google Maps</cite>
+  </blockquote>
+</div>
+
+<div class="blur-note">
+  <div class="blur-note-inner">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6B6560" stroke-width="1.8" style="flex-shrink:0;margin-top:1px"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+    <p>En algunas reseñas, los fragmentos que no guardan relación con mi desempeño aparecen visualmente atenuados. El foco de este portafolio es el servicio y la atención que brindé, no el establecimiento en sí.</p>
+  </div>
+</div>
+
+<section class="reviews-section">
+  <div class="section-eyebrow">Lo que dicen quienes me conocieron trabajando</div>
+  <h2 class="section-title">Reseñas en Google Maps</h2>
+  <p class="section-sub">Testimonios reales de personas que vivieron de cerca mi trabajo y mi forma de atender. Texto original de cada reseña, sin modificaciones.</p>
+  <div class="reviews-grid" id="grid">
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#5B6B7A">N</div>
+          <div><div class="rname">nahiu P. (cafee)</div><div class="rmeta">1 reseña · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body"><span class="b">Muy lindo y delicioso todo!!</span> y la atención de la moza <span class="a">abril</span> 10/10 la verdad, muy bueno y recomendable, todo un amor ♡</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#5B6B7A">J</div>
+          <div><div class="rname">Jonathan Ricaldez</div><div class="rmeta">1 reseña · hace un año</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body">La atención del lugar es excelente (<span class="a">Abril</span> una crack), así como la merienda. <span class="b">Primera vez q pasamos con mi novia y quedamos satisfechos. La red velvet la rompió. Muy rica la merienda en general.</span> Prometo volver pronto 🤙</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#B5704F">R</div>
+          <div><div class="rname">romina paola Cejas</div><div class="rmeta">1 reseña · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body"><span class="b">Hermoso lugar, fuimos a merendar por el cumpleaños de mi sobrina y la verdad todo muy rico y</span> muy buena la atención, la mesera <span class="a">Abril</span> muy amable 💕</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#B5704F">W</div>
+          <div><div class="rname">Wanda Stella</div><div class="rmeta">4 reseñas · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body"><span class="a">Abril</span> nos atendió súper ❤️❤️❤️ <span class="b">todo estuvo muy rico. Comimos vegan, veggie y tradi</span> 😅</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#6B5B4A">S</div>
+          <div><div class="rname">Silvina González</div><div class="rmeta">Local Guide · 25 reseñas · hace un año</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body"><span class="b">El lugar es cómodo, muy rico y abundante.</span> La atención y la amabilidad de <span class="a">Abril</span> muy cordial. Muy recomendable.</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#8C7A6B">M</div>
+          <div><div class="rname">Milagros milena paola Maciel</div><div class="rmeta">1 reseña · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body"><span class="b">Hermoso lugar!!! Un ambiente hermoso,</span> la atención impecable, amamos a la moza <span class="a">Abril</span>, la verdad que vamos a volver con mis amigas</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#7A5B6B">A</div>
+          <div><div class="rname">Analia Cejas</div><div class="rmeta">1 reseña · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body"><span class="b">Hermosa y calida cafeteria, la comida exelente y</span> la atencion de <span class="a">abril</span> espectacular, super recomiendo</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#5B6B7A">N</div>
+          <div><div class="rname">Nadia Gonzalez</div><div class="rmeta">Local Guide · 11 reseñas · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body">Muy rico y fresco todo, la atención de <span class="a">ABRIL</span> excelente te dan ganas de volver, <span class="b">lamento que haya venido otra mesera que no nos atendió a agarrar la propina que era para Abril.</span></p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#4A6B5B">R</div>
+          <div><div class="rname">Rocio Jaydi</div><div class="rmeta">3 reseñas · hace un año</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body">Excelente todo, la atención de <span class="a">abril</span> ❤️ la merienda y el ambiente. <span class="b">Tienen juegos de mesa para pasar el rato,</span> todo muy prolijo y lindo...</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#7A6B5B">A</div>
+          <div><div class="rname">Agustina Mbaruque</div><div class="rmeta">5 reseñas · hace un año</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body">¡Muy buena la atención! <span class="b">Yo que padezco celiaquía, las opciones que tienen son riquísimas.</span> La mesera, <span class="a">Abril</span>, que estuvo a disposición todo el tiempo, muy atenta al servicio, 10/10.</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#7A5B6B">G</div>
+          <div><div class="rname">guillermo fernandez</div><div class="rmeta">7 reseñas · hace un año</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body"><span class="b">Exelente comida todo fresco muy rico,</span> todo exelente atención. La mesera <span class="a">abril</span> una genia muy amable y predispuesta a qué pasen un buen momento.</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#B5704F">C</div>
+          <div><div class="rname">Cinthia Soledad Cejas</div><div class="rmeta">Local Guide · 3 reseñas · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body"><span class="b">Un lugar muy cálido, acogedor, bien acondicionado, todo riquísimo 😊,</span> excelente atención de <span class="a">Abril</span>. Pasamos una tarde de cumple en el mejor lugar, recomendable al 💯. Gracias, gracias, gracias!!!</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#4A5B6B">R</div>
+          <div><div class="rname">Romina Forales</div><div class="rmeta">5 reseñas · hace un año</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body"><span class="b">Muy lindo lugar, espacioso cómodo y lindo,</span> la mesera <span class="a">Abril</span> nos atendió muy amablemente <span class="b">y la merienda fue exquisita, un lindo lugar en lafe para pasar la tarde</span></p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#4A5B6B">B</div>
+          <div><div class="rname">Brisa Pousa</div><div class="rmeta">1 reseña · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body"><span class="b">Fui a desayunar y riquísimo todo,</span> muy buena atención de <span class="a">Abril</span> una genia que encima me recomendó cosas buenísimas !!!</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#7A5B6B">D</div>
+          <div><div class="rname">Diame Esteves</div><div class="rmeta">8 reseñas · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body"><span class="b">La comida muy rica!</span> Comí comida vegetariana que me recomendó la genia de <span class="a">abril</span>, excelente atención 💗</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#4A6B5B">G</div>
+          <div><div class="rname">Graciela Paez</div><div class="rmeta">1 reseña · hace un año</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body"><span class="b">Hoy festejamos el cumple de Sofy!! La verdad muy buena atención todo muy rico</span> y gracias a <span class="a">abril</span> x la atención..muy recomendable 💕</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#8C7A6B">P</div>
+          <div><div class="rname">Pablo Corbalán</div><div class="rmeta">1 reseña · hace un año</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body"><span class="a">Abril</span> muchas gracias por su atención, una excelente persona, siempre alegre, <span class="b">buen ambiente del lugar y los mejores sabores de Laferrere</span></p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#6B5B4A">L</div>
+          <div><div class="rname">Luchi 21</div><div class="rmeta">1 reseña · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body"><span class="b">Muy buen servicio! Tienen una gran variedad de productos SIN TACC y un increible servicio, muy recomendable</span> y la atención de <span class="a">Abril</span> es excelente!</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#6B5B4A">N</div>
+          <div><div class="rname">Natalia Alegre</div><div class="rmeta">2 reseñas · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body"><span class="b">Muy lindo lugar, muy rico todo</span> y excelente atención de <span class="a">Abril</span> ...muy simpática y amigable</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#4A6B5B">N</div>
+          <div><div class="rname">Nancy Torrico</div><div class="rmeta">2 reseñas · hace un año</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body"><span class="b">Muy lindo lugar,</span> la atención muy buena... Nos atendió <span class="a">Abril</span> muy amable</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#5B7A6B">K</div>
+          <div><div class="rname">kaley stella</div><div class="rmeta">1 reseña · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body"><span class="b">Las opciones vegan súper ricas,</span> la atención muy buena nos atendió <span class="a">Abril</span> ✨</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#5B7A6B">L</div>
+          <div><div class="rname">Laura Daniela Gomez</div><div class="rmeta">1 reseña · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body">Hermosa experiencia!! Muy buena atención <span class="a">abril</span> una dulce gracias!!! 💗</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#7A5B6B">N</div>
+          <div><div class="rname">Natalia Micheli</div><div class="rmeta">4 reseñas · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body">Muy buena atención de <span class="a">Abril</span> <span class="b">y la comida riquísima!</span></p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#6B8C7A">S</div>
+          <div><div class="rname">Sabrina Portillo</div><div class="rmeta">9 reseñas · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body"><span class="b">Comida vegana muy rica!</span> Merienda atendida por <span class="a">Abril</span>, una copada ❤️❤️</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#7A5B6B">M</div>
+          <div><div class="rname">Mauricio Lepore</div><div class="rmeta">1 reseña · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body"><span class="b">Muy buen lugar en Laferrere,</span> la atención de <span class="a">Abril</span> es muy buena, súper recomendable.</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#7A6B5B">D</div>
+          <div><div class="rname">Diego Hernan Cejas</div><div class="rmeta">2 reseñas · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body">Muy buena atención de la mesera <span class="a">abril</span> muy amable y buena onda</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#5B6B7A">F</div>
+          <div><div class="rname">Florencia Carolina Hernandez</div><div class="rmeta">1 reseña · hace un año</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body"><span class="b">Todo riquísimo!!!</span> <span class="a">Abril</span>, una genia 💗 super atenta y amorosa 💗</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#7A5B6B">C</div>
+          <div><div class="rname">Claudio Morelli</div><div class="rmeta">Local Guide · 11 reseñas · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body">Muy buena comida y atención de <span class="a">Abril</span>, <span class="b">lugar muy tranquilo, alejado del ruido del centro de Ramos Mejía. Para recomendar y volver. Muy bueno el avocado de la casa y las medialunas de masa madre con jamón y queso una bomba!!!</span></p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#6B5B4A">V</div>
+          <div><div class="rname">val</div><div class="rmeta">15 reseñas · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body"><span class="b">Muy buen servicio y comida, hermosa ambientación y reitero la comida de excelente calidad, en tiempo y forma con presentación muy linda.</span> Gracias especiales a <span class="a">abril</span> que nos atendió con mucha onda y carisma, todo 10/10, voy a volver</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#6B5B4A">R</div>
+          <div><div class="rname">Ro Lopez</div><div class="rmeta">3 reseñas · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body"><span class="b">Abundan las opciones Veganas y Sin Tacc!! Todo muy lindo, nos pedimos una french toast, medialunas rellenas sin tacc de jamón y queso, avocado y de pastelera. Para tomar un capuchino italiano, un exprimido y un vainilla latte. Todo muy rico y abundante,</span> genial la atención 10/10, nos atendió <span class="a">Abril</span> q es una genia! muy recomendado!!</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#6B5B4A">S</div>
+          <div><div class="rname">SonryYT</div><div class="rmeta">2 reseñas · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body">Todo 1000/10. Con la atención de la señorita <span class="a">Abril</span> te genera un ambiente muy lindo en el que te sentís súper bienvenido, sinceramente imposible no quedarse después de tan lindo servicio</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#7A5B6B">C</div>
+          <div><div class="rname">Cami Delga</div><div class="rmeta">7 reseñas · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body"><span class="b">Hermoso lugar, con un montón de opciones veganas riquísimas! Súper amables todos.</span> La mesera <span class="a">Abril</span> una genia. Muy recomendable! 😍❤️</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#4A6B5B">A</div>
+          <div><div class="rname">Adru Liberte</div><div class="rmeta">10 reseñas · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="e" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body"><span class="b">Festejamos un cumpleaños y fueron muy amables con el servicio y la predisposición.</span> Nos atendió <span class="a">Abril</span>, fue muy amena, como todo el personal.</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#4A5B6B">A</div>
+          <div><div class="rname">Ana Cattaneo</div><div class="rmeta">3 reseñas · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body">Excelente servicio por parte de <span class="a">Abril</span>. <span class="b">El ambiente muy agradable y la comida muy rica y accesible.</span></p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#6B5B4A">A</div>
+          <div><div class="rname">ALAN BENEDETTELLI</div><div class="rmeta">10 reseñas · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body"><span class="b">Visite por primera vez este lugar y la experiencia no pudo haber sido mejor. Desde la comida, la atención y el ambiente.</span> Nos atendió <span class="a">Abril</span>, una moza super atenta y simpática, <span class="b">pedimos un milkshake americano muy abundante y rico. Los precios son accesibles y los platos realmente abundantes. El espacio muy cómodo, cuenta con juegos de mesa para niños y un hermoso balcón en su piso superior.</span> Sin duda, volveré.</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#4A5B6B">L</div>
+          <div><div class="rname">Lucila Guarnuccio</div><div class="rmeta">Local Guide · 202 reseñas · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body"><span class="b">Fui hoy a merendar y estaba todo riquísimo. No es mi primera vez, ya he venido otras tres veces mas. Siempre vuelvo porque no solo no suele haber espera sino que la comida es exquisita y tiene precios super accesibles. Me gusta mucho que de todas las comidas haya opciones veganas y celíacas.</span> Hoy particularmente nos atendió la moza <span class="a">Abril</span>, nos recomendó un Te "Flowers" riquísimo, fue super simpatica y nos preguntó como estaba todo. Me gusta que haya un seguimiento en la atención. Super visiten este lugar y gracias <span class="a">Abril</span> por tu excelente atención 💗</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#5B7A6B">A</div>
+          <div><div class="rname">Alan Primo</div><div class="rmeta">3 reseñas · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body">Excelente todo, es la primera ves que me preguntan si soy Celiaco o vegano, <span class="b">pedí un frapu y un tostado, estaba de 10 el tostado gigante re cargado de jamón y queso.</span> Me atendió la genia de <span class="a">Abril</span>, le puso mucha onda! Sin dudas vamos a volver 🥳</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#6B8C7A">M</div>
+          <div><div class="rname">Melina B</div><div class="rmeta">6 reseñas · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body"><span class="b">No puedo creer la hermosa experiencia que es desde la atención de las chicas, el lugar y por supuesto el brunch vegano que está completísimo y delicioso. Riquísimo todo reitero, calidad de delicatessen,</span> la atención de diez y <span class="a">Abril</span> se lució en atenciones y siempre nos dio un servicio con una sonrisa. <span class="b">Así da gusto festejar un San Valentín atrasado,</span> volveremos sin duda!</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#4A5B6B">T</div>
+          <div><div class="rname">Thomas Adduci</div><div class="rmeta">Local Guide · 41 reseñas · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body"><span class="b">Excelente experiencia en el lugar, las chicas que atienden son super amables y carismáticas, el servicio fue súper rápido, mucha variedad de platos en la carta y todo muy rico.</span> Por sobre todo destaco la atención de <span class="a">Abril</span>, una genia, nos recomendó que pedir y fue todo riquísimo!</p>
+    </div>
+    <div class="card" style="border-left:3px solid var(--accent)">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#888">C</div>
+          <div><div class="rname">César Querol</div><div class="rmeta">Local Guide · 224 reseñas · hace 2 años · ⭐⭐</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="e" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="e" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="e" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body">Nos atendió <span class="a">Abril</span>, estaba sola, atendiendo varias mesas a la vez en un lugar bastante amplio, creo que no daba abasto con todo, sin embargo, <span class="a">muy atenta, servicial y muy simpática.</span> <span class="b">Pedimos una degustacion/brunch y aparte de las 2 infusiones incluidas en el menú, otras 2 infusiones extra. A favor, lo salado. El pan de queso estaba excelente, los sandwiches muy buenos. Las tostadas que vinieron estaban hechas de un pan que tenía la miga cruda, así que no se pudieron comer.</span></p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#8C7A6B">M</div>
+          <div><div class="rname">Monique –</div><div class="rmeta">Local Guide · 22 reseñas · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body"><span class="b">Hermoso lugar, tiene una terraza grande. Fui con una amiga a merendar.</span> Nos atendió <span class="a">Abril</span>, quien fue muy amable y cordial, en todo momento estuvo atenta a lo que necesitaríamos.</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#4A6B5B">P</div>
+          <div><div class="rname">Pisani Denisa</div><div class="rmeta">2 reseñas · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body"><span class="b">Buenísima opción para celíacos y veganos. La carta es super amplia con casi todas las opciones sin tacc. Muy abundante los platos.</span> Y las chicas super amables, <span class="a">Abril</span> nos atendió y no dejó de sonreír, super dulce.</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#6B8C7A">R</div>
+          <div><div class="rname">Rosa Martin</div><div class="rmeta">1 reseña · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body">Me gustó mucho la atención de la señorita <span class="a">Abril</span>. <span class="b">El lugar me encantó todo muy lindo.</span> Voy a recomendarlos. Adelante sigan así!!! 🌹❤️</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#5B6B7A">A</div>
+          <div><div class="rname">Alexia Sarachman</div><div class="rmeta">11 reseñas · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body"><span class="b">Muy hermoso día, fuimos a un Café Literario, comimos riquísimo, en un lugar lleno de detalles y muy bien cuidado.</span> La moza <span class="a">Abril</span> te atiende con dulzura. <span class="b">Muy buen lugar y me regalaron un café</span> ❤️</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#6B8C7A">J</div>
+          <div><div class="rname">Joaquin Smulever</div><div class="rmeta">1 reseña · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body"><span class="b">Exelente lugar para merendar, super abundante y todo muy rico.</span> Genia <span class="a">Abril</span> q nos atendió!</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#5B6B7A">Y</div>
+          <div><div class="rname">Yazmin Almonacid</div><div class="rmeta">Local Guide · 37 reseñas · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body"><span class="b">¡Venir siempre es un lujo! La gran variedad de opciones tanto sin TACC como veganas dan placer ❤️.</span> <span class="a">Abril</span> se esmera en su atención y es muy simpática.</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#B5704F">S</div>
+          <div><div class="rname">Sol Osuna</div><div class="rmeta">3 reseñas · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body"><span class="b">El lugar muy tranquilo y la comida muy rica.</span> <span class="a">Abril</span> nos atendió muy amable. Súper recomendable</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#7A5B6B">F</div>
+          <div><div class="rname">Florencia Abigail Diaz</div><div class="rmeta">1 reseña · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body"><span class="b">Muy rico todo,</span> nos atendió una mesera llamada <span class="a">Abril</span> muy simpatica y atenta. Recomendó varias cosas en base a los gustos una genia 10/10</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#7A6B5B">P</div>
+          <div><div class="rname">Pinto Margarido Zoe</div><div class="rmeta">1 reseña · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body"><span class="b">muy lindo lugar,</span> la mesera <span class="a">Abril</span> muy paciente y amable, nos ayudó con la decisión de nuestro pedido dan ganas de volver!</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#8C7A6B">S</div>
+          <div><div class="rname">Sofia Hernandez</div><div class="rmeta">1 reseña · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body"><span class="b">Fuimos a merendar y la verdad todo de 10! Porción abundante y servicio excelente 🙌🏼</span> <span class="a">Abril</span> una genia, nos recomendó la torta antojo y una french toast 🍓💕</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#6B5B4A">R</div>
+          <div><div class="rname">Rocío Tau</div><div class="rmeta">3 reseñas · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body"><span class="b">¡Riquísima la comida! Tienen gran variedad de opciones veganas.</span> La atención excelente, nos atendió <span class="a">Abril</span> quien fue muy amable. Lo recomiendo</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#4A6B5B">G</div>
+          <div><div class="rname">Guadalupe Caballero</div><div class="rmeta">1 reseña · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body"><span class="b">Muy buen servicio, la comida estupenda y la atención fabulosa,</span> si van les recomiendo que pidan por la moza <span class="a">abril</span></p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#4A5B6B">Y</div>
+          <div><div class="rname">Yami D'Amato</div><div class="rmeta">7 reseñas · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body"><span class="b">Super recomendable, sobretodo por la variedad veg que tiene el lugar. Todo muy rico</span> y la atención de <span class="a">Abril</span> increíble!!!</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#6B8C7A">C</div>
+          <div><div class="rname">cecilia vazquez</div><div class="rmeta">13 reseñas · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body"><span class="b">Excelente lugar todo muy rico,</span> y la atención de <span class="a">Abril</span> mucho mejor. Super recomendable</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#6B8C7A">F</div>
+          <div><div class="rname">Fabricio</div><div class="rmeta">Local Guide · 25 reseñas · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body"><span class="b">Excelente. Carta muy variada, buenos precios, buen ambiente</span> y muy buena atención, especialmente de <span class="a">Abril</span>. No se puede pedir más.</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#5B7A6B">M</div>
+          <div><div class="rname">Milagros Asim</div><div class="rmeta">3 reseñas · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body"><span class="b">Muy rico todo, mucha variedad, hay opciones sin tacc y veganas,</span> <span class="a">Abril</span> una genia! ❤️</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#B5704F">E</div>
+          <div><div class="rname">Eduardo Paul Contardi Soria</div><div class="rmeta">Local Guide · 38 reseñas · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body"><span class="b">Muy lindo lugar, comida rica</span> y la atención de <span class="a">Abril</span> excelente. Recomiendo!</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#7A5B6B">M</div>
+          <div><div class="rname">Maria Cristina Alvarez</div><div class="rmeta">3 reseñas · hace un año</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body">Fuimos atendidas muy bien <span class="a">Abril</span>! <span class="b">El lugar nos encanta xque tiene muchas opciones sin tacc y todo muy rico!</span></p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#B5704F">N</div>
+          <div><div class="rname">Nuria Fernandez</div><div class="rmeta">12 reseñas · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body"><span class="b">Muy lindo lugar, la terraza es divina, la comida es buena</span> y la atención de las chicas es genial, especialmente de <span class="a">Abril</span>.</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#6B8C7A">B</div>
+          <div><div class="rname">Belen Antonella Stroia</div><div class="rmeta">9 reseñas · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body">Increíble! <span class="a">Abril</span> es un amor que nos atendió de 10. <span class="b">La milanesa vegana riquísima,</span> volveré mil gracias!!!!!!!!!!</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#B5704F">M</div>
+          <div><div class="rname">María Fernanda Muthular</div><div class="rmeta">Local Guide · 53 reseñas · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body"><span class="b">Un lugar excelente y muy bien ambientado.</span> La atención de <span class="a">Abril</span>, ¡espectacular! Vale la pena.</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#6B5B4A">A</div>
+          <div><div class="rname">Aldana Campagno</div><div class="rmeta">1 reseña · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body"><span class="b">Muy rico todo, nos atendieron súper amable,</span> <span class="a">Abril</span> una genia.</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#5B7A6B">F</div>
+          <div><div class="rname">Francisco Zaccaro</div><div class="rmeta">3 reseñas · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body"><span class="b">Muy rico todo y en lugar hermoso.</span> La atencion de <span class="a">abril</span> 10 puntos. ¡volveria!!</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#5B7A6B">A</div>
+          <div><div class="rname">Adriana Cerdan</div><div class="rmeta">4 reseñas · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body">Excelente atención, excelente comida y muy buena atención de <span class="a">abril</span> muy amable y simpática gracias por todo</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#4A6B5B">G</div>
+          <div><div class="rname">Grimmjowpanterra</div><div class="rmeta">2 reseñas · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body">Excelente atención en todo momento del personal en especial de <span class="a">abril</span> <span class="b">y toda la comida muy rica</span></p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#8C7A6B">K</div>
+          <div><div class="rname">Karina Obregon</div><div class="rmeta">Local Guide · 14 reseñas · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body"><span class="b">Muy rico todo y muy amables las chicas,</span> en especial <span class="a">Abril</span>.</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#5B7A6B">T</div>
+          <div><div class="rname">Tomas Carvajal Lara</div><div class="rmeta">1 reseña · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body"><span class="b">Muy rico todo!</span> <span class="a">Abril</span>, una maravilla, nos atendió de lujo</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#7A5B6B">L</div>
+          <div><div class="rname">Lucía Flores</div><div class="rmeta">Local Guide · 9 reseñas · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body"><span class="b">Ideal para venir a comer cositas sin TACC!</span> La atención de <span class="a">Abril</span> buenísima, super amable ❤️</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#5B7A6B">P</div>
+          <div><div class="rname">Patricia Straccia</div><div class="rmeta">2 reseñas · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body">Excelente servicio. Fuimos atendido por <span class="a">Abril</span> maravillosa atención. Muy recomendable</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#8C7A6B">N</div>
+          <div><div class="rname">nélida giglio</div><div class="rmeta">1 reseña · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body">Nos atendió <span class="a">Abril</span>, exelente atención, cordial, muy amable, amorosa</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#4A5B6B">A</div>
+          <div><div class="rname">Abril Pisman</div><div class="rmeta">1 reseña · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body"><span class="b">muy lindo todo.</span> La atención muy buena de <span class="a">Abril</span>. Volvería 🙌🏼</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#B5704F">J</div>
+          <div><div class="rname">Juli Cajigao</div><div class="rmeta">1 reseña · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body"><span class="b">variedad de comidas sin tacc muy rica</span> y buena atención de <span class="a">abril</span></p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#7A5B6B">J</div>
+          <div><div class="rname">Jose Romero</div><div class="rmeta">3 reseñas · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body">Muy buena la atención de <span class="a">Abril</span>, en todo momento muy atenta.</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#7A6B5B">J</div>
+          <div><div class="rname">Juliana Bertolon</div><div class="rmeta">Local Guide · 37 reseñas · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body"><span class="b">Riquísima la comida</span> y super atenta <span class="a">Abril</span></p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#7A6B5B">I</div>
+          <div><div class="rname">Isabel Bianquet</div><div class="rmeta">1 reseña · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body">EXELENTEMETE NOS ATENDIO <span class="a">ABRIL</span> UN AMOR GRACIAS X TU ATENCIÓN</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#4A6B5B">D</div>
+          <div><div class="rname">Diosa de Venus</div><div class="rmeta">5 reseñas · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body">Excelente atención de <span class="a">Abril</span> ❤️</p>
+    </div>
+    <div class="card">
+      <div class="card-header">
+        <div style="display:flex;gap:10px;align-items:center">
+          <div class="av" style="background:#7A6B5B">N</div>
+          <div><div class="rname">Noelia Gomez</div><div class="rmeta">4 reseñas · hace 2 años</div></div>
+        </div>
+        <div class="stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      </div>
+      <p class="card-body"><span class="a">Abril</span> una genia</p>
+    </div>  </div>
+</section>
+
+<footer>
+  <div class="footer-name">Abril Denise Toloza</div>
+  <p>
+    <a href="mailto:toloza.abril.denise@gmail.com">toloza.abril.denise@gmail.com</a> &nbsp;·&nbsp;
+    <a href="https://wa.me/541167802938" target="_blank">+54 11 6780-2938</a> &nbsp;·&nbsp;
+    <a href="https://www.linkedin.com/in/abriltoloza" target="_blank">linkedin.com/in/abriltoloza</a>
+  </p>
+  <hr class="fd">
+  <p>Reseñas reales de clientes durante el período 2023–2024. Texto original sin modificaciones. Los fragmentos atenuados corresponden a contenido que no hace referencia a mi desempeño.</p>
+</footer>
+
+<script>
+function openModal(id) {
+  const m = document.getElementById(id);
+  m.style.display = 'flex';
+  const box = m.querySelector('.contact-modal-box');
+  box.style.animation = 'none';
+  void box.offsetWidth;
+  box.style.animation = 'popIn .4s cubic-bezier(.2,.8,.2,1) .05s forwards';
+}
+function closeModal(id) {
+  const m = document.getElementById(id);
+  const box = m.querySelector('.contact-modal-box');
+  box.style.transition = 'opacity .2s, transform .2s';
+  box.style.opacity = '0';
+  box.style.transform = 'translateY(12px) scale(.97)';
+  m.style.background = 'rgba(0,0,0,0)';
+  setTimeout(() => { m.style.display = 'none'; box.style.transition=''; }, 200);
+}
+
+// Scroll-reveal cards
+const cards = document.querySelectorAll('.card');
+const io = new IntersectionObserver((entries) => {
+  entries.forEach((e, i) => {
+    if (e.isIntersecting) {
+      setTimeout(() => e.target.classList.add('visible'), i * 40);
+      io.unobserve(e.target);
+    }
+  });
+}, {threshold: 0.08});
+cards.forEach(c => io.observe(c));
+
+// Particle canvas
+const canvas = document.getElementById('heroCanvas');
+const ctx = canvas.getContext('2d');
+let particles = [];
+function resize() { canvas.width = canvas.offsetWidth; canvas.height = canvas.offsetHeight; }
+resize();
+window.addEventListener('resize', resize);
+for (let i = 0; i < 38; i++) {
+  particles.push({
+    x: Math.random() * canvas.width,
+    y: Math.random() * canvas.height,
+    r: Math.random() * 2.5 + 0.5,
+    dx: (Math.random() - 0.5) * 0.35,
+    dy: (Math.random() - 0.5) * 0.35,
+    o: Math.random() * 0.18 + 0.04
+  });
+}
+function animate() {
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  particles.forEach(p => {
+    ctx.beginPath();
+    ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+    ctx.fillStyle = `rgba(255,255,255,${p.o})`;
+    ctx.fill();
+    p.x += p.dx; p.y += p.dy;
+    if (p.x < 0 || p.x > canvas.width) p.dx *= -1;
+    if (p.y < 0 || p.y > canvas.height) p.dy *= -1;
+  });
+  requestAnimationFrame(animate);
+}
+animate();
+</script>
+</body>
+</html>
